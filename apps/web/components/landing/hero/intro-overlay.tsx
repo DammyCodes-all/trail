@@ -8,7 +8,7 @@ export function IntroOverlay() {
     <div
       data-intro-overlay
       aria-hidden="true"
-      className="pointer-events-none fixed inset-0 z-50 flex items-center justify-center"
+      className="pointer-events-none fixed inset-0 z-50 hidden items-center justify-center"
     >
       <div
         data-intro-bg
